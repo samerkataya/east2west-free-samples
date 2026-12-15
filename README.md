@@ -15,6 +15,10 @@ Every sample downloads from this repository's [Releases](../../releases) page: o
 | 2027 Printable Planner | The first 3 pages of the 95-page planner | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/2027-planner) | [Gumroad](https://samerkataya.gumroad.com/l/2027-planner) |
 | Teacher's Classroom Kit | The first 3 pages of the English edition, A4 | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/teacher-classroom-kit) | [Gumroad](https://samerkataya.gumroad.com/l/teacher-classroom-kit) |
 | Freelance Income & Expense Tracker | The Income sheet with its settings, formulas live | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/english-freelance-tracker) | [Gumroad](https://samerkataya.gumroad.com/l/english-freelance-tracker) |
+| Egyptian Freelancer Kit | The rate sheet, English, 2 pages: the equation that turns your income target into an hourly rate, the minimum-rate table and three pricing methods | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/egyptian-freelancer-kit) | [Gumroad](https://samerkataya.gumroad.com/l/egyptian-freelancer-kit) |
+| Gulf CV Kit | The Gulf CV template in Word, English: the editable two-page CV, ready to fill in | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/gulf-cv-kit) | [Gumroad](https://samerkataya.gumroad.com/l/gulf-cv-kit) |
+| The Complete Wedding Planner Bundle | One printable page from the Wedding Budget Planner: "Budget at a glance", a category table with the suggested share of the budget | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/complete-wedding-planner-bundle) | [Gumroad](https://samerkataya.gumroad.com/l/complete-wedding-planner-bundle) |
+| Ramadan 2027 Arabic Posts Kit | Three of the thirty post designs, 1080x1080, as they go out | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/ramadan-2027-arabic-posts) | [Gumroad](https://samerkataya.gumroad.com/l/ramadan-2027-arabic-posts) |
 
 ## How to read a sample
 
@@ -40,5 +44,9 @@ You may use these free files in your own work. No other licence is granted. Each
 - أجندة ٢٠٢٧: أول ٣ صفحات من الأجندة (٩٥ صفحة).
 - باكدج المدرس: أول ٣ صفحات من النسخة الإنجليزية A4.
 - متتبع دخل ومصروفات الفريلانسر: شيت الدخل مع الإعدادات، بمعادلاته.
+- كيت الفريلانسر المصري: ورقة الأسعار إنجليزي، صفحتين — معادلة سعر الساعة، وجدول الحد الأدنى، وتلات طرق تسعير.
+- Gulf CV Kit: قالب السي في بالوورد إنجليزي، صفحتين، جاهز تملاه.
+- حزمة تنظيم الفرح: صفحة طباعة واحدة من مفكرة ميزانية الفرح، "نظرة سريعة على الميزانية" بالنسب المقترحة لكل بند.
+- شنطة رمضان ٢٠٢٧ بوستات: تلاتة من التلاتين تصميم، ١٠٨٠×١٠٨٠.
 
 الملفات المجانية دي تقدر تستخدمها في شغلك. مفيش ترخيص تاني. كل منتج مدفوع ليه ترخيصه على صفحته، والملفات المدفوعة للاستخدام الشخصي أو لمشروع واحد، وممنوع إعادة بيعها أو مشاركتها.
