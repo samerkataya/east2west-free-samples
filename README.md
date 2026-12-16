@@ -1,28 +1,35 @@
 # east2west — free samples
 
-Free samples of the digital products published by east2west (Samer Kataya). Each one is a real piece of the product it comes from, cut down to a few pages or one working sheet, so you can see how it is made before you buy it.
+Free samples of the digital products published by east2west (Samer Kataya). Each one is a real piece of the product it comes from, not a preview: a few pages, one working sheet, or a few designs. Browse the folder, open what interests you, and decide from the real thing.
 
-Every sample downloads from this repository's [Releases](../../releases) page: one click, no signup, no email.
+Every sample is in this repository under [`samples/`](samples), one folder per product. The same files are also attached to [Releases](../../releases) if you prefer a one-click download.
 
-| Product | What the free sample is | Sample | Full product |
-| --- | --- | --- | --- |
-| The Accounting Office Pack | The 38-task month-end close checklist in English and Arabic, the one-page close map, and one live bank reconciliation sheet | [Free sample](https://github.com/samerkataya/accounting-office-pack-free/releases/tag/v1.0) | [Gumroad](https://samerkataya.gumroad.com/l/accounting-office-pack) |
-| Ramadan 2027 Family Planner | The first 3 pages of the English A4 edition of the 59-page planner | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/ramadan-family-planner-2027) | [Gumroad](https://samerkataya.gumroad.com/l/ramadan-family-planner-2027) |
-| The Gulf Interview & Offer Kit | The first 3 pages of The Gulf Interview Playbook, English | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/gulf-interview-and-offer-kit) | [Gumroad](https://samerkataya.gumroad.com/l/gulf-interview-and-offer-kit) |
-| My First Arabic Letters | The first 3 pages of the 58-page letter workbook, A4 | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/arabic-letters-kit) | [Gumroad](https://samerkataya.gumroad.com/l/arabic-letters-kit) |
-| Quote to Cash Workbook | The Quote sheet with its rate card and settings, formulas live, English edition | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/quote-to-cash-workbook) | [Gumroad](https://samerkataya.gumroad.com/l/quote-to-cash-workbook) |
-| The Freelance Client Kit | The Scope of Work, English, 2 pages, from the six-contract set | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/freelance-client-kit) | [Gumroad](https://samerkataya.gumroad.com/l/freelance-client-kit) |
-| 2027 Printable Planner | The first 3 pages of the 95-page planner | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/2027-planner) | [Gumroad](https://samerkataya.gumroad.com/l/2027-planner) |
-| Teacher's Classroom Kit | The first 3 pages of the English edition, A4 | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/teacher-classroom-kit) | [Gumroad](https://samerkataya.gumroad.com/l/teacher-classroom-kit) |
-| Freelance Income & Expense Tracker | The Income sheet with its settings, formulas live | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/english-freelance-tracker) | [Gumroad](https://samerkataya.gumroad.com/l/english-freelance-tracker) |
-| Egyptian Freelancer Kit | The rate sheet, English, 2 pages: the equation that turns your income target into an hourly rate, the minimum-rate table and three pricing methods | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/egyptian-freelancer-kit) | [Gumroad](https://samerkataya.gumroad.com/l/egyptian-freelancer-kit) |
-| Gulf CV Kit | The Gulf CV template in Word, English: the editable two-page CV, ready to fill in | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/gulf-cv-kit) | [Gumroad](https://samerkataya.gumroad.com/l/gulf-cv-kit) |
-| The Complete Wedding Planner Bundle | One printable page from the Wedding Budget Planner: "Budget at a glance", a category table with the suggested share of the budget | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/complete-wedding-planner-bundle) | [Gumroad](https://samerkataya.gumroad.com/l/complete-wedding-planner-bundle) |
-| Ramadan 2027 Arabic Posts Kit | Three of the thirty post designs, 1080x1080, as they go out | [Free sample](https://github.com/samerkataya/east2west-free-samples/releases/tag/ramadan-2027-arabic-posts) | [Gumroad](https://samerkataya.gumroad.com/l/ramadan-2027-arabic-posts) |
+| Product | What the free sample is | Price on the store | Sample | Product page |
+| --- | --- | --- | --- | --- |
+| The Accounting Office Pack | The 38-task month-end close checklist in English and Arabic, the one-page close map, and the bank reconciliation sheet with its formulas working | $19 | [4 files](samples/accounting-office-pack) | [Store](https://samerkataya.gumroad.com/l/accounting-office-pack) |
+| The Freelance Client Kit | The Scope of Work, two pages in English, one of the six contracts and forms in the kit | $29 | [PDF](samples/freelance-client-kit/Free-Sample-Scope-of-Work-EN.pdf) | [Store](https://samerkataya.gumroad.com/l/freelance-client-kit) |
+| Quote to Cash Workbook | The Quote sheet from the English edition, with its rate card, settings and live formulas | $12 | [XLSX](samples/quote-to-cash-workbook/Free-Sample-Quote-to-Cash-Quote-Sheet.xlsx) | [Store](https://samerkataya.gumroad.com/l/quote-to-cash-workbook) |
+| Egyptian Freelancer Kit | The rate sheet, English, both pages: your income target turned into an hourly rate, a minimum-rate table and three pricing methods | $12 | [PDF](samples/egyptian-freelancer-kit/Free-Sample-Egyptian-Freelancer-Kit-Rate-Sheet-EN.pdf) | [Store](https://samerkataya.gumroad.com/l/egyptian-freelancer-kit) |
+| Freelance Income & Expense Tracker | The Income sheet with its Settings tab, formulas live and the sample rows left in place | $9.76 | [XLSX](samples/english-freelance-tracker/Free-Sample-Freelance-Income-Tracker.xlsx) | [Store](https://samerkataya.gumroad.com/l/english-freelance-tracker) |
+| The Gulf Interview & Offer Kit | The first three pages of The Gulf Interview Playbook, English edition | $19 | [PDF](samples/gulf-interview-and-offer-kit/Free-Sample-Gulf-Interview-Playbook-EN.pdf) | [Store](https://samerkataya.gumroad.com/l/gulf-interview-and-offer-kit) |
+| The Egyptian Payroll Pack | The rate sheet with every figure dated and sourced, the January sheet where you type a 31 December wage and read what the insurance figures become, and the calendar of what is due and on what basis | $19 | [XLSX](samples/egyptian-payroll-pack/Free-Sample-Egyptian-Payroll-Pack.xlsx) | [Store](https://samerkataya.gumroad.com/l/egyptian-payroll-pack) |
+| The 30-Day Content Calendar Pack | Three days from the clinic track in both languages, plus the six-week rhythm | $19 | [PDF](samples/content-calendar-pack/Free-Sample-30-Day-Content-Calendar-Pack.pdf) | [Store](https://samerkataya.gumroad.com/l/content-calendar-pack) |
+| Gulf CV Kit | The Gulf CV template, English, as an editable Word file, two pages | $19 | [DOCX](samples/gulf-cv-kit/Free-Sample-Gulf-CV-Template-EN.docx) | [Store](https://samerkataya.gumroad.com/l/gulf-cv-kit) |
+| Teacher's Classroom Kit | The first three pages of the English edition, A4 | $9.47 | [PDF](samples/teacher-classroom-kit/Free-Sample-Teachers-Classroom-Kit-EN.pdf) | [Store](https://samerkataya.gumroad.com/l/teacher-classroom-kit) |
+| My First Arabic Letters | The first three pages of the 58-page Letter Workbook, A4 | $14 | [PDF](samples/arabic-letters-kit/Free-Sample-My-First-Arabic-Letters-Workbook-A4.pdf) | [Store](https://samerkataya.gumroad.com/l/arabic-letters-kit) |
+| 2027 Printable Planner | The first three pages of the 95-page planner | $11.65 | [PDF](samples/2027-planner/Free-Sample-2027-Planner.pdf) | [Store](https://samerkataya.gumroad.com/l/2027-planner) |
+| The Complete Wedding Planner Bundle | One printable page from the Wedding Budget Planner, "Budget at a glance" | $29 | [PDF](samples/complete-wedding-planner-bundle/Free-Sample-Wedding-Budget-Planner-Budget-at-a-Glance.pdf) | [Store](https://samerkataya.gumroad.com/l/complete-wedding-planner-bundle) |
+| Ramadan 2027 Arabic Posts Kit | Three of the thirty post designs, 1080x1080 | $24 | [3 PNGs](samples/ramadan-2027-arabic-posts) | [Store](https://samerkataya.gumroad.com/l/ramadan-2027-arabic-posts) |
+| The WhatsApp Sales Kit | Three scripts from the 44, Arabic and English: the reply to "how much", the objection to the price, and the follow-up after three days | $12 | [PDF](samples/whatsapp-sales-kit/Free-Sample-The-WhatsApp-Sales-Kit.pdf) | [Store](https://samerkataya.gumroad.com/l/whatsapp-sales-kit) |
+| Ramadan 2027 Family Planner | The first three pages of the English A4 edition of the 59-page planner | $14 | [PDF](samples/ramadan-family-planner-2027/Free-Sample-Ramadan-2027-Family-Planner-EN.pdf) | [Store](https://samerkataya.gumroad.com/l/ramadan-family-planner-2027) |
+
+Prices are the ones shown on the store when this page was written; the product page always has the current price.
+
+One product on the store, the Freelancer Client CRM & Pipeline Tracker, has no free sample yet, so there is none here.
 
 ## How to read a sample
 
-PDF samples are the opening pages of the real file, with a line at the foot of each page saying it is a sample. Excel samples are the working sheets with their formulas intact, taken from the full workbook and left empty for you to type in. Nothing in a sample is made up for the sample: it is the product itself, shortened.
+PDF samples are the opening pages of the real file, with a line at the foot of each page saying it is a sample. Excel samples are the working sheets with their formulas intact, taken from the full workbook. The Word CV is the template itself. Nothing here is made up for the sample: it is the product, shortened.
 
 ## Use
 
@@ -30,23 +37,12 @@ You may use these free files in your own work. No other licence is granted. Each
 
 ## بالعربي
 
-دي نماذج مجانية من منتجات east2west (سامر قطايا). كل نموذج جزء حقيقي من المنتج نفسه، مختصر لصفحات قليلة أو شيت واحد شغال، عشان تشوفه قبل ما تشتري.
+دي نماذج مجانية من منتجات east2west (سامر قطايا). كل نموذج جزء حقيقي من المنتج نفسه، مش معاينة: كام صفحة، أو شيت واحد شغال، أو كام تصميم. افتح اللي يهمك واحكم من الحاجة الحقيقية.
 
-كل نموذج بيتنزل من صفحة Releases في المستودع ده: دوسة واحدة، من غير تسجيل ولا إيميل.
+كل نموذج في المستودع ده جوه فولدر [`samples`](samples)، فولدر لكل منتج. ونفس الملفات موجودة كمان في صفحة Releases لو تحب تنزيل بدوسة واحدة.
 
-الجدول فوق فيه كل منتج، والنموذج المجاني بتاعه، ولينك المنتج الكامل على جومرود. النماذج دي:
-- حزمة المكتب المحاسبي: تشيك ليست الإقفال ٣٨ مهمة عربي وإنجليزي، وخريطة الإقفال، وشيت تسوية بنك شغال.
-- مفكرة رمضان العائلية ٢٠٢٧: أول ٣ صفحات من نسخة إنجليزي A4 (المفكرة ٥٩ صفحة).
-- حزمة المقابلة والعرض في الخليج: أول ٣ صفحات من دليل المقابلة إنجليزي.
-- حروفي الأولى: أول ٣ صفحات من كراسة الحروف (٥٨ صفحة).
-- دفتر من عرض السعر للتحصيل: شيت عرض السعر مع Rate Card والإعدادات، بمعادلاته.
-- حزمة العميل للفريلانسر: نموذج نطاق العمل إنجليزي، صفحتين، من مجموعة العقود الستة.
-- أجندة ٢٠٢٧: أول ٣ صفحات من الأجندة (٩٥ صفحة).
-- باكدج المدرس: أول ٣ صفحات من النسخة الإنجليزية A4.
-- متتبع دخل ومصروفات الفريلانسر: شيت الدخل مع الإعدادات، بمعادلاته.
-- كيت الفريلانسر المصري: ورقة الأسعار إنجليزي، صفحتين — معادلة سعر الساعة، وجدول الحد الأدنى، وتلات طرق تسعير.
-- Gulf CV Kit: قالب السي في بالوورد إنجليزي، صفحتين، جاهز تملاه.
-- حزمة تنظيم الفرح: صفحة طباعة واحدة من مفكرة ميزانية الفرح، "نظرة سريعة على الميزانية" بالنسب المقترحة لكل بند.
-- شنطة رمضان ٢٠٢٧ بوستات: تلاتة من التلاتين تصميم، ١٠٨٠×١٠٨٠.
+الجدول فوق فيه كل منتج، والنموذج المجاني بتاعه، وسعره في المتجر، ولينك صفحة المنتج. الأسعار هي اللي كانت معروضة وقت كتابة الصفحة دي، وصفحة المنتج دايمًا فيها السعر الحالي.
+
+فيه منتج واحد في المتجر، Freelancer Client CRM & Pipeline Tracker، لسه مفيش له نموذج مجاني، فمفيش نموذج له هنا.
 
 الملفات المجانية دي تقدر تستخدمها في شغلك. مفيش ترخيص تاني. كل منتج مدفوع ليه ترخيصه على صفحته، والملفات المدفوعة للاستخدام الشخصي أو لمشروع واحد، وممنوع إعادة بيعها أو مشاركتها.
