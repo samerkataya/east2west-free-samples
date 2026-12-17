@@ -22,10 +22,9 @@ Every sample is in this repository under [`samples/`](samples), one folder per p
 | Ramadan 2027 Arabic Posts Kit | Three of the thirty post designs, 1080x1080 | $24 | [3 PNGs](samples/ramadan-2027-arabic-posts) | [Store](https://samerkataya.gumroad.com/l/ramadan-2027-arabic-posts) |
 | The WhatsApp Sales Kit | Three scripts from the 44, Arabic and English: the reply to "how much", the objection to the price, and the follow-up after three days | $12 | [PDF](samples/whatsapp-sales-kit/Free-Sample-The-WhatsApp-Sales-Kit.pdf) | [Store](https://samerkataya.gumroad.com/l/whatsapp-sales-kit) |
 | Ramadan 2027 Family Planner | The first three pages of the English A4 edition of the 59-page planner | $14 | [PDF](samples/ramadan-family-planner-2027/Free-Sample-Ramadan-2027-Family-Planner-EN.pdf) | [Store](https://samerkataya.gumroad.com/l/ramadan-family-planner-2027) |
+| Freelancer Client CRM & Pipeline Tracker | Six sheets of the workbook, twenty rows of live formulas on each data sheet: Dashboard, Settings, Leads, Pipeline, Follow-ups and Invoices, with the dropdowns and colour flags working | $14 | [XLSX](samples/freelancer-client-crm/Free-Sample-Freelancer-Client-CRM.xlsx) | [Store](https://samerkataya.gumroad.com/l/freelancer-client-crm) |
 
 Prices are the ones shown on the store when this page was written; the product page always has the current price.
-
-One product on the store, the Freelancer Client CRM & Pipeline Tracker, has no free sample yet, so there is none here.
 
 ## How to read a sample
 
@@ -42,7 +41,5 @@ You may use these free files in your own work. No other licence is granted. Each
 كل نموذج في المستودع ده جوه فولدر [`samples`](samples)، فولدر لكل منتج. ونفس الملفات موجودة كمان في صفحة Releases لو تحب تنزيل بدوسة واحدة.
 
 الجدول فوق فيه كل منتج، والنموذج المجاني بتاعه، وسعره في المتجر، ولينك صفحة المنتج. الأسعار هي اللي كانت معروضة وقت كتابة الصفحة دي، وصفحة المنتج دايمًا فيها السعر الحالي.
-
-فيه منتج واحد في المتجر، Freelancer Client CRM & Pipeline Tracker، لسه مفيش له نموذج مجاني، فمفيش نموذج له هنا.
 
 الملفات المجانية دي تقدر تستخدمها في شغلك. مفيش ترخيص تاني. كل منتج مدفوع ليه ترخيصه على صفحته، والملفات المدفوعة للاستخدام الشخصي أو لمشروع واحد، وممنوع إعادة بيعها أو مشاركتها.
