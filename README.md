@@ -6,6 +6,7 @@ Every sample is in this repository under [`samples/`](samples), one folder per p
 
 | Product | What the free sample is | Price on the store | Sample | Product page |
 | --- | --- | --- | --- | --- |
+| Quran Plan | Nine pages from the 30-page planner: the contents, how to use it, the 30-juz grid, the revision ladder, the duas page and the reality check, plus the Arabic cover and the Arabic juz grid | $9.99 | [PDF](samples/quran-plan/Quran-Plan-free-sample.pdf) | [Store](https://samerkataya.gumroad.com/l/quran-plan) |
 | The Accounting Office Pack | The 38-task month-end close checklist in English and Arabic, the one-page close map, and the bank reconciliation sheet with its formulas working | $19 | [4 files](samples/accounting-office-pack) | [Store](https://samerkataya.gumroad.com/l/accounting-office-pack) |
 | The Freelance Client Kit | The Scope of Work, two pages in English, one of the six contracts and forms in the kit | $29 | [PDF](samples/freelance-client-kit/Free-Sample-Scope-of-Work-EN.pdf) | [Store](https://samerkataya.gumroad.com/l/freelance-client-kit) |
 | Quote to Cash Workbook | The Quote sheet from the English edition, with its rate card, settings and live formulas | $12 | [XLSX](samples/quote-to-cash-workbook/Free-Sample-Quote-to-Cash-Quote-Sheet.xlsx) | [Store](https://samerkataya.gumroad.com/l/quote-to-cash-workbook) |
@@ -20,9 +21,11 @@ Every sample is in this repository under [`samples/`](samples), one folder per p
 | 2027 Printable Planner | The first three pages of the 95-page planner | $11.65 | [PDF](samples/2027-planner/Free-Sample-2027-Planner.pdf) | [Store](https://samerkataya.gumroad.com/l/2027-planner) |
 | The Complete Wedding Planner Bundle | One printable page from the Wedding Budget Planner, "Budget at a glance" | $29 | [PDF](samples/complete-wedding-planner-bundle/Free-Sample-Wedding-Budget-Planner-Budget-at-a-Glance.pdf) | [Store](https://samerkataya.gumroad.com/l/complete-wedding-planner-bundle) |
 | Ramadan 2027 Arabic Posts Kit | Three of the thirty post designs, 1080x1080 | $24 | [3 PNGs](samples/ramadan-2027-arabic-posts) | [Store](https://samerkataya.gumroad.com/l/ramadan-2027-arabic-posts) |
-| The WhatsApp Sales Kit | Three scripts from the 44, Arabic and English: the reply to "how much", the objection to the price, and the follow-up after three days | $12 | [PDF](samples/whatsapp-sales-kit/Free-Sample-The-WhatsApp-Sales-Kit.pdf) | [Store](https://samerkataya.gumroad.com/l/whatsapp-sales-kit) |
+| The Sales Message Kit | Three scripts from the 44, Arabic and English: the reply to "how much", the objection to the price, and the follow-up after three days | $12 | [PDF](samples/whatsapp-sales-kit/Free-Sample-The-Sales-Message-Kit.pdf) | [Store](https://samerkataya.gumroad.com/l/whatsapp-sales-kit) |
 | Ramadan 2027 Family Planner | The first three pages of the English A4 edition of the 59-page planner | $14 | [PDF](samples/ramadan-family-planner-2027/Free-Sample-Ramadan-2027-Family-Planner-EN.pdf) | [Store](https://samerkataya.gumroad.com/l/ramadan-family-planner-2027) |
 | Freelancer Client CRM & Pipeline Tracker | Six sheets of the workbook, twenty rows of live formulas on each data sheet: Dashboard, Settings, Leads, Pipeline, Follow-ups and Invoices, with the dropdowns and colour flags working | $14 | [XLSX](samples/freelancer-client-crm/Free-Sample-Freelancer-Client-CRM.xlsx) | [Store](https://samerkataya.gumroad.com/l/freelancer-client-crm) |
+| The Studio Set | One real print from the set, A4, ready to print: "Paid in full, on time" | $12 | [PDF](samples/the-studio-set/Free-Sample-The-Studio-Set.pdf) | [Store](https://samerkataya.gumroad.com/l/the-studio-set) |
+| The Moon Set | Print 01, The Lunar Cycle, A4: all eight phases in one row, each one named | $14 | [PDF](samples/the-moon-set/Free-Sample-The-Moon-Set.pdf) | [Store](https://samerkataya.gumroad.com/l/the-moon-set) |
 
 Prices are the ones shown on the store when this page was written; the product page always has the current price.
 
