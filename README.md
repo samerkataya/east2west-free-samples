@@ -1,6 +1,6 @@
 # east2west — free samples
 
-Free samples of the digital products published by east2west (Samer Kataya). Each one is a real piece of the product it comes from, not a preview: a few pages, one working sheet, or a few designs. Browse the folder, open what interests you, and decide from the real thing.
+Free samples of the digital products published by [east2west](https://east2west.pages.dev) (Samer Kataya). Each one is a real piece of the product it comes from, not a preview: a few pages, one working sheet, or a few designs. Browse the folder, open what interests you, and decide from the real thing.
 
 Every sample is in this repository under [`samples/`](samples), one folder per product. The same files are also attached to [Releases](../../releases) if you prefer a one-click download.
 
